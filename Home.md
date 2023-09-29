@@ -22,7 +22,36 @@ Develop an AI-powered recommendation engine to suggest dishes based on individua
 4. **Django or Flask**: For backend development.
 5. **PostgreSQL**: For database management.
 6. **Docker**: For containerization.
-7. **AWS or Google Cloud Platform**: For cloud services.
+7. **Google Cloud Platform**: For cloud services.
+
+###Google Cloud Technology Stack:
+BigOrders will need the following to cloud services from Google Cloud:
+1. **BigQquery**: To store and analyze data about users, restaurants, and dishes.
+BigQuery is a highly scalable and secure data warehouse that can handle large amounts of data from a variety of sources. BigOrders can use BigQuery to store data about users, such as their past orders, and ratings. It can also store data about restaurants, such as their menus, locations, and ratings. And it can store data about dishes, such as their ingredients, nutritional information, and popularity.
+2. **Cloud CDN**: To deliver recommendations to users quickly and reliably.Cloud CDN is a content delivery network that can deliver recommendations to users quickly and reliably. The startup can use Cloud CDN to cache recommendations in servers that are closer to users. This will reduce latency and improve the user experience.
+
+###Cost of Google Cloud Service:
+The cost of using BigQuery and Cloud CDN for BigOrders will vary depending on the amount of data stored, the number of queries run, and the amount of traffic served. However, here is a rough estimate:
+
+BigQuery
+
+Storage: Free for the first 1TB of data per month, then $0.02 per GB.
+Queries: Free for the first 100,000 queries per month, then $0.05 per query.
+
+Cloud CDN
+
+Cache egress: $0.08 per GB for traffic.
+Assuming that the BigOrders stores 10TB of data in BigQuery and runs 10,000 queries per month, it would cost about $200 per month. 
+
+Of course, these are just estimates. The actual cost will vary depending on the specific usage.
+
+Here are some tips for reducing the cost of using BigQuery and Cloud CDN that I found from research that will be helpful:
+
+Use BigQuery's managed storage service. This will automatically optimize your data storage and reduce costs.
+Use BigQuery's machine learning engine to pre-process your data. This can reduce the number of queries you need to run and save money.
+Use Cloud CDN's caching features. This will store your static content in servers closer to your users and reduce the amount of traffic that needs to be transferred.
+Use Cloud CDN's traffic shaping features. This will allow you to control the amount of traffic that is served from Cloud CDN and save money on egress fees.
+Google Cloud also offers a number of discounts for startups, including the Google Cloud Startup Program. Startups can also get free credits to use Google Cloud services. It will be helpful to look into this as well. 
 
 ## **II. Inputs:**
 
