@@ -24,13 +24,13 @@ Develop an AI-powered recommendation engine to suggest dishes based on individua
 6. **Docker**: For containerization.
 7. **Google Cloud Platform**: For cloud services.
 
-###Google Cloud Technology Stack:
+**Google Cloud Technology Stack:**
 BigOrders will need the following to cloud services from Google Cloud:
 1. **BigQquery**: To store and analyze data about users, restaurants, and dishes.
 BigQuery is a highly scalable and secure data warehouse that can handle large amounts of data from a variety of sources. BigOrders can use BigQuery to store data about users, such as their past orders, and ratings. It can also store data about restaurants, such as their menus, locations, and ratings. And it can store data about dishes, such as their ingredients, nutritional information, and popularity.
 2. **Cloud CDN**: To deliver recommendations to users quickly and reliably.Cloud CDN is a content delivery network that can deliver recommendations to users quickly and reliably. The startup can use Cloud CDN to cache recommendations in servers that are closer to users. This will reduce latency and improve the user experience.
 
-###Cost of Google Cloud Service:
+**Cost of Google Cloud Service:**
 The cost of using BigQuery and Cloud CDN for BigOrders will vary depending on the amount of data stored, the number of queries run, and the amount of traffic served. However, here is a rough estimate:
 
 BigQuery
